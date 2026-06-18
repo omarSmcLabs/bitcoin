@@ -1,0 +1,7 @@
+Date: 16 June 2026
+I am trying to add a new address type in bitcoin, OutputType, for creating a script for staking that will be like 
+creatmultisig rpc. But unlike createmultisig RPC which doesn't have an outputtype, but has TxoutType, my cretestaking 
+contarct will have dedicated address type.
+
+Thats why I am also creating a dedicated address keypool with the help of creating a decriptor spkh(" + xpub + "/44h) 
+like  desc_prefix = "pkh(" + xpub + "/44h" in generateWalletDescriptor() for outputType::STAKING
